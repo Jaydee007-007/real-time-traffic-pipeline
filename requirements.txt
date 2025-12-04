@@ -1,0 +1,18 @@
+# Core Data Engineering
+apache-airflow==2.7.0
+pandas==2.0.3
+numpy==1.24.3
+
+# API and HTTP Requests
+requests==2.31.0
+
+# AWS S3 Integration
+s3fs==2023.6.0
+
+# Database Connectivity
+SQLAlchemy==2.0.19
+PyMySQL==1.1.0
+
+# Additional Dependencies (installed with airflow)
+# - python-dateutil
+# - pytz
