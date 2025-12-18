@@ -17,11 +17,11 @@ def transform_data():
     s3 = S3FileSystem()
 
     # S3 bucket directory (raw data) - with s3:// for reading
-    DIR = 's3://ece5984-s3-davisu/traffic_raw/'
+    DIR = 's3://traffic_raw/'
     print(f"\n1. Looking for raw data in: {DIR}")
 
     # S3 bucket directory (clean) - NO s3:// prefix to match load_db!
-    DIR_WH = 'ece5984-s3-davisu/traffic_clean'
+    DIR_WH = '/traffic_clean'
     print(f"   Will save cleaned data to: {DIR_WH}")
 
     # Load raw pickle

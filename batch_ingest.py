@@ -10,7 +10,7 @@ from datetime import datetime, timezone
 
 def ingest_data():
 
-    API_KEY = "wJHTkR76t0aC2GO52CbSh1pnn4vo0IXX"
+    API_KEY = ""
 
     LOCATIONS = {
         "nyc_1": (40.7505, -73.9934),
@@ -26,7 +26,7 @@ def ingest_data():
     }
 
     # S3 bucket directory (data lake)
-    DIR = 's3://ece5984-s3-davisu/traffic_raw/'
+    DIR = 's3://traffic_raw/'
 
     s3 = S3FileSystem()
 

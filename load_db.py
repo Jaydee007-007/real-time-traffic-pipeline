@@ -13,7 +13,7 @@ def load_data():
     s3 = S3FileSystem()
 
     # S3 bucket directory - NO s3:// prefix
-    DIR_wh = 'ece5984-s3-davisu/traffic_clean'
+    DIR_wh = '/traffic_clean'
 
     print(f"Loading files from: {DIR_wh}")
 
@@ -61,8 +61,8 @@ def load_data():
     print("\n✅ All pickle files loaded successfully!")
 
     # Create sqlalchemy engine to connect to MySQL
-    user = "admin"
-    pw = "0xUPw3#ooQr><D]o!iD!m4L~BJbJ"
+    user = ""
+    pw = ""
     endpnt = "data-eng-db.cluster-cwgvgleixj0c.us-east-1.rds.amazonaws.com"
     db_name = "davisu"
 
